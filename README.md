@@ -1,2 +1,15 @@
 # BMW-CIC-CarPlay
-Independent Apple CarPlay, Android Auto and vehicle application platform for BMW CIC Professional.
+
+**Planned – Development has not started yet.**
+
+A proposed application platform for read-only vehicle displays and optional phone projection. Apple CarPlay and Android Auto are research goals. Integration depends on authorization, licensing and device support.
+
+## Scope
+
+The initial target is **CIC Professional**. No release, installer, firmware support or verified vehicle compatibility is available. There is nothing to install.
+
+This project follows [BMW-CIC-Emulator](https://github.com/chavder-1st/BMW-CIC-Emulator) in the BAQO development sequence. Current implementation work is in [BMW-CIC-Emulator](https://github.com/chavder-1st/BMW-CIC-Emulator).
+
+[Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changes](CHANGELOG.md)
+
+An independent community project with no affiliation with or endorsement by BMW, Apple or Google. A project license has yet to be selected.
